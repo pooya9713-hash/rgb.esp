@@ -1,0 +1,10 @@
+ESP32 endpoint expected by this app:
+
+GET /set?color=RRGGBB&brightness=0..100
+
+Wi-Fi access point:
+SSID: NOVA-RGB
+Password: 12345678
+IP: 192.168.4.1
+
+The previously supplied ESP32 sketch uses this exact endpoint format.
